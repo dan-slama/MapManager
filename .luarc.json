@@ -1,0 +1,11 @@
+{
+  "runtime.version": "Lua 5.1",
+  "diagnostics.globals": [
+    "LibStub",
+    "QuestieLoader",
+    "MapManagerDB",
+    "MapManagerWorldMapButtonMixin",
+    "SLASH_MAPMANAGER1",
+    "SLASH_MAPMANAGER2"
+  ]
+}
